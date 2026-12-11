@@ -11,3 +11,4 @@
 # the t-252 window and no longer drives the score.
 #
 # Format: TICKER  # event, event date, expires YYYY-MM-DD, confirmed YYYY-MM-DD
+MRNA    # cancer-vaccine trial readout (+177% day, -20% next day), event 2026-08-19, expires 2027-08-19, confirmed 2026-12-11
